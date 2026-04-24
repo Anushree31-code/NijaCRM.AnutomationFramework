@@ -1,0 +1,1 @@
+# NijaCRM.AnutomationFramework
