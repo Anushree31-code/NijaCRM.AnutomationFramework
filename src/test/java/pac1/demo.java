@@ -1,10 +1,18 @@
 package pac1;
 
+import org.testng.annotations.Test;
+
 public class demo {
 
-	public static void main(String[] args) {
-		System.out.println("hello good morning");
-
-	}
+@Test
+public void Create_contact_Date() {
+	System.out.println("first job committed");
+}
+public void Create_contact_ID() {
+	System.out.println("first job committed");
+}
+public void Create_contact_NUM() {
+	System.out.println("first job committed");
+}
 
 }
